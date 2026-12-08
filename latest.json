@@ -1,6 +1,1 @@
-{
-  "code": 16,
-  "name": "1.0.16",
-  "url": "https://raw.githubusercontent.com/mate-oss999/expenses-updates/main/expenses.apk",
-  "notes": "תשלומים והלוואות, חשבונות הבית בקבוצה אחת (כולל חשבונות כל חודשיים), וידג'ט למסך הבית, ולמידה מתיקוני קטגוריה."
-}
+{"code": 17, "name": "1.0.17", "url": "https://raw.githubusercontent.com/mate-oss999/expenses-updates/main/expenses.apk", "notes": "מסך סיכום החודש, יום חיוב ורישום אוטומטי לקבועות ולהלוואות, סכום משוער לחשבונות כמו חשמל ומים, והקלדה ישירה של מספר התשלומים"}
