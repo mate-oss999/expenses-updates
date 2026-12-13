@@ -1,1 +1,1 @@
-{"code":29,"name":"1.0.29","url":"https://raw.githubusercontent.com/mate-oss999/expenses-updates/main/expenses.apk","notes":"• העברות בין חשבונות נמצאות עכשיו ב\"עריכת הכנסות\", ושייכות לחודש שעורכים\n• ההעברות מופיעות גם בכרטיס ההכנסה בדף התקציבים\n• העברה קבועה אפשר לדלג עליה בחודש מסוים בלבד"}
+{"code": 30, "name": "1.0.30", "url": "https://raw.githubusercontent.com/mate-oss999/expenses-updates/main/expenses.apk", "notes": "• קנייה באשראי נספרת בחודש שבו היא יורדת מהבנק (לפי יום החיוב של הכרטיס), בכל הדפים\n• בדף ההוצאות: רשימה של קניות באשראי מהחודש שייספרו בחודש הבא"}
