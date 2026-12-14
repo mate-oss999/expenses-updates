@@ -1,1 +1,1 @@
-{"code": 31, "name": "1.0.31", "url": "https://raw.githubusercontent.com/mate-oss999/expenses-updates/main/expenses.apk", "notes": "• יעד: אפשר לחזור ל\"בלי תאריך יעד\"\n• כפתור \"העברה ליעד אחר\" בכל יעד\n• הפקדה או משיכה בחודש עתידי משפיעה רק מאותו חודש והלאה"}
+{"code": 32, "name": "1.0.32", "url": "https://raw.githubusercontent.com/mate-oss999/expenses-updates/main/expenses.apk", "notes": "• תשלום עם תאריך מאוחר יותר בחודש נספר בדיוק כמו תשלום של היום, בלי \"חוסר\" שלא קיים"}
