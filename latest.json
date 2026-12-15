@@ -1,1 +1,1 @@
-{"code": 32, "name": "1.0.32", "url": "https://raw.githubusercontent.com/mate-oss999/expenses-updates/main/expenses.apk?v=32", "notes": "• תשלום עם תאריך מאוחר יותר בחודש נספר בדיוק כמו תשלום של היום, בלי \"חוסר\" שלא קיים"}
+{"code":33,"name":"1.0.33","url":"https://raw.githubusercontent.com/mate-oss999/expenses-updates/main/expenses.apk?v=33","notes":"התקציבים להוצאות משתנות משותפים לכל הבנקים ומופיעים אותו דבר בכל בנק. העברה בין בנקים לא יוצרת יותר חוסר בגלל התקציב."}
